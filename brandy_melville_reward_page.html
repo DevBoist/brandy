@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5f7" />
+    <title>Brandy Melville | Member Reward</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f4f5f7;
+        color: #111;
+        font-family: Arial, Helvetica, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        width: min(100% - 32px, 900px);
+        margin: 14px auto 42px;
+      }
+      .hero {
+        background: #fff;
+        border: 1px solid #e5e5e5;
+        border-radius: 29px;
+        box-shadow: 0 3px 5px #00000016;
+        text-align: center;
+        padding: 54px 34px 32px;
+      }
+      .brand {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(32px, 5vw, 43px);
+        letter-spacing: -1.7px;
+        margin: 0 0 42px;
+        font-weight: 500;
+        color: #211e1e;
+      }
+      .heart {
+        color: #f8dddd;
+        font-family: Arial, sans-serif;
+        font-size: 0.98em;
+        vertical-align: 1px;
+        padding: 0 3px;
+      }
+      .eyebrow {
+        font-size: 23px;
+        font-weight: 700;
+        margin: 0 0 10px;
+      }
+      .amount {
+        font-size: clamp(60px, 9vw, 78px);
+        font-weight: 400;
+        letter-spacing: -3px;
+        line-height: 1.08;
+        margin: 0 0 12px;
+      }
+      h1 {
+        font-size: clamp(25px, 4vw, 35px);
+        margin: 0 0 16px;
+        font-weight: 700;
+      }
+      .intro {
+        font-size: clamp(17px, 2.6vw, 24px);
+        line-height: 1.35;
+        color: #40556d;
+        max-width: 780px;
+        margin: 0 auto;
+      }
+      .section-title {
+        text-align: center;
+        font-size: 23px;
+        margin: 31px 0 20px;
+        font-weight: 700;
+      }
+      .steps {
+        display: grid;
+        gap: 15px;
+      }
+      .step {
+        min-height: 79px;
+        border-radius: 21px;
+        background: #eef0f3;
+        display: flex;
+        align-items: center;
+        gap: 19px;
+        padding: 13px 18px;
+      }
+      .num {
+        height: 48px;
+        width: 48px;
+        flex: 0 0 48px;
+        border-radius: 50%;
+        background: #000;
+        color: #fff;
+        display: grid;
+        place-items: center;
+        font-size: 25px;
+        font-weight: 700;
+      }
+      .step p {
+        margin: 0;
+        color: #18324e;
+        font-size: clamp(17px, 2.3vw, 23px);
+        font-weight: 700;
+        line-height: 1.3;
+      }
+      .cta {
+        margin-top: 23px;
+        min-height: 89px;
+        width: 100%;
+        border-radius: 50px;
+        background: #000;
+        color: #fff;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        font-size: clamp(19px, 2.8vw, 27px);
+        font-weight: 700;
+        padding: 18px 22px;
+        transition:
+          background 0.18s,
+          transform 0.18s;
+      }
+      .cta:hover {
+        background: #242424;
+        transform: translateY(-1px);
+      }
+      .arrow {
+        font-size: 34px;
+        font-weight: 400;
+        line-height: 1;
+      }
+      .info {
+        background: #fff;
+        border-radius: 22px;
+        margin-top: 16px;
+        padding: 28px 27px 23px;
+        text-align: center;
+      }
+      .info h2 {
+        font-size: 22px;
+        margin: 0 0 18px;
+      }
+      .info p {
+        font-size: clamp(16px, 2.3vw, 21px);
+        line-height: 1.42;
+        color: #40556d;
+        margin: 0;
+      }
+      .disclosure {
+        font-size: 11px;
+        line-height: 1.55;
+        color: #777;
+        text-align: center;
+        margin: 20px auto 0;
+        max-width: 760px;
+      }
+      @media (max-width: 520px) {
+        .wrap {
+          width: min(100% - 22px, 900px);
+          margin-top: 11px;
+        }
+        .hero {
+          padding: 38px 17px 27px;
+          border-radius: 23px;
+        }
+        .brand {
+          margin-bottom: 32px;
+        }
+        .eyebrow {
+          font-size: 18px;
+        }
+        .section-title {
+          font-size: 19px;
+          margin: 27px 0 15px;
+        }
+        .step {
+          min-height: 68px;
+          gap: 13px;
+          padding: 11px 13px;
+          border-radius: 17px;
+        }
+        .num {
+          width: 40px;
+          height: 40px;
+          flex-basis: 40px;
+          font-size: 21px;
+        }
+        .cta {
+          min-height: 70px;
+          border-radius: 40px;
+        }
+        .info {
+          padding: 23px 17px;
+        }
+        .info h2 {
+          font-size: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <div class="brand">Brandy<span class="heart">♥</span>Melville</div>
+        <p class="eyebrow">EXCLUSIVE OFFER</p>
+        <div class="amount" id="rewardAmount">$750</div>
+        <h1>Member Reward</h1>
+        <p class="intro">
+          Unlock amazing savings and exclusive rewards just for being a Brandy
+          Melville member
+        </p>
+      </section>
+
+      <h2 class="section-title">HOW TO CLAIM</h2>
+      <section class="steps" aria-label="How to claim your reward">
+        <div class="step">
+          <span class="num">1</span>
+          <p>Click the Button Below</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <p>Enter Your Basic Info</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <p>Complete 4-5 deals</p>
+        </div>
+        <div class="step">
+          <span class="num">4</span>
+          <p>Claim up to $750 Brandy Melville Gift Card</p>
+        </div>
+      </section>
+
+      <a class="cta" id="claimButton" href="#offer-details">
+        <span id="ctaText">Claim Your $750 Reward</span
+        ><span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <section class="info" id="offer-details">
+        <h2>HOW DO I QUALIFY AND CLAIM MY REWARD?</h2>
+        <p>
+          To qualify for your Brandy Melville reward, you'll need to complete
+          4-5 qualifying deals as specified by the offer provider. Be sure to
+          finish each deal from start to completion. Once all requirements are
+          successfully verified, check the provider's instructions to see
+          whether you're eligible to claim your reward.
+        </p>
+      </section>
+
+      <p class="disclosure">
+        Affiliate promotion: this page is independently operated and may earn a
+        commission when visitors use its offer link. It is not the official
+        Brandy Melville website. Reward availability, qualification
+        requirements, and redemption are subject to the affiliate offer
+        provider's terms. Use Brandy Melville trademarks and branding only as
+        permitted by your affiliate agreement.
+      </p>
+    </main>
+    <script>
+      // Replace this with your real affiliate tracking URL before publishing.
+      const affiliateUrl = "https://linkthem.net/?offer_id=382&aff_id=209893";
+
+      const claimButton = document.getElementById("claimButton");
+
+      claimButton.href = affiliateUrl;
+      // claimButton.target = "_blank";
+      claimButton.rel = "noopener noreferrer";
+    </script>
+  </body>
+</html>
